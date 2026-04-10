@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+.venv-agent/
+.venv-gateway/
+venv/
+
+# Env files
+.env
+.env.*
+!.env.agent.example
+!.env.gateway.example
+env/
+ENV/
+.envrc
+
+# Local planning notes
+PLAN.md
+plan.md
+
+# Runtime artifacts
+logs/
+*.log
+*.pid
+*.pid.lock
+.stack.pids.json
+.agent_session.json
+*agent_session*.json
+*session_store*.json
+
+# Local stack/source artifacts
+source.txt
+SOURCES.txt
+*.stack
+*.stacktrace
+
+# Build metadata
+*.egg-info/
+
+# Secret files
+secrets/
+secret.*
+*.secret
+*.secrets
+*.key
+*.pem
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+.vercel
